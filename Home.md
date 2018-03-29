@@ -1,4 +1,4 @@
 # blockchain for life science (BCLS)
-* Communities
-* Projects
-* Articles
+* [Communities](Communities)
+* [Projects](Projects)
+* [Articles](Articles)
