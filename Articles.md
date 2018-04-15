@@ -19,4 +19,4 @@
 
 ## Others
 * [An Indian state is using blockchain to collect DNA data of 50 million citizens](https://qz.com/1244824/andhra-pradesh-is-using-blockchain-to-collect-dna-data-of-50-million-citizens/)
-  * インドの州が　[SHIVOM](https://shivom.io/) 社と共同で５０００万人分のゲノムデータを集めてBCで管理する
+  * インドの州が　[SHIVOM](https://shivom.io/) 社と共同で5000万人分のゲノムデータを集めてBCで管理する
