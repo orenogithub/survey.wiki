@@ -1,3 +1,4 @@
+[General links](https://github.com/orenogithub/BC/wiki/General-links)
 # blockchain for life science (BCLS)
 * [Communities](Communities)
 * [Projects](Projects)
