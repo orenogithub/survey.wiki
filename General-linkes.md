@@ -5,3 +5,5 @@
 * [ISO/TC 307 Blockchain and distributed ledger technologies](https://www.iso.org/committee/6266604.html)
 # Platforms
 * 
+# Resources
+* [AWS Blockchain Templates](https://aws.amazon.com/jp/blockchain/templates/)
