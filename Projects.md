@@ -3,3 +3,4 @@
 * [Nebula Genomics](https://www.nebulagenomics.io/)
 * [MedRec](https://medrec.media.mit.edu/)
 * [DOCKCHAIN](https://pokitdok.com/dokchain/)
+* [SHIVOM](https://shivom.io/)
