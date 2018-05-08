@@ -1,1 +1,0 @@
-* [SHIVOM](https://shivom.io/)
