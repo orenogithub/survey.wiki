@@ -1,5 +1,5 @@
 # Breedings
-* [Resources](Resources_Breedings)
+* [Resources](Resource_Breedings)
 
 # Synthetic Biology
 * [Resources](Resources_SB)
