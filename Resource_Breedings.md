@@ -5,4 +5,3 @@
   * [github](https://github.com/SouthGreenPlatform/AgroLD)
 * Breeding API [BrAPI](https://brapi.org/)
 
-# スマートセルインダストリー（NEDO）
