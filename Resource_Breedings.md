@@ -3,6 +3,7 @@
 * [International Treaty on Plant Genetic Resources for Food and Agriculture](http://www.fao.org/plant-treaty/en/)
 * Agronomic Linked Data [AgroLD](http://volvestre.cirad.fr:8080/agrold/)
   * [github](https://github.com/SouthGreenPlatform/AgroLD)
+* [Agroportal](http://agroportal.lirmm.fr/)
 * Elixer [Plant Science Use Case](https://www.elixir-europe.org/use-cases/plant-sciences)
   * Minimum Information About a Plant Phenotyping Experiment [MIAPPE](http://www.miappe.org/)
   * Breeding API [BrAPI](https://brapi.org/)
