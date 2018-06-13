@@ -4,7 +4,7 @@
 * Agronomic Linked Data [AgroLD](http://volvestre.cirad.fr:8080/agrold/)
   * [github](https://github.com/SouthGreenPlatform/AgroLD)
 * [Agroportal](http://agroportal.lirmm.fr/)
-  * AgroPortal (102) と BioPortal (865) の重なりは 29
+  * AgroPortal (102) と BioPortal (865) の重なりは 32
 * Elixer [Plant Science Use Case](https://www.elixir-europe.org/use-cases/plant-sciences)
   * Minimum Information About a Plant Phenotyping Experiment [MIAPPE](http://www.miappe.org/)
   * Breeding API [BrAPI](https://brapi.org/)
