@@ -25,6 +25,12 @@
     * [Nebula Genomics](https://www.nebulagenomics.io/)
     * [MedRec](https://medrec.media.mit.edu/)
 
+### IEEE
+* [Blockchains and Smart Contracts for the Internet of Things](https://ieeexplore.ieee.org/document/7467408/)
+* [Hawk: The Blockchain Model of Cryptography and Privacy-Preserving Smart Contracts](https://ieeexplore.ieee.org/document/7546538/)
+* [Decentralizing Privacy: Using Blockchain to Protect Personal Data](https://ieeexplore.ieee.org/document/7163223/)
+* [Identity-based network security for commercial blockchain services](https://ieeexplore.ieee.org/document/8301713/)
+
 ## Others
 * [An Indian state is using blockchain to collect DNA data of 50 million citizens](https://qz.com/1244824/andhra-pradesh-is-using-blockchain-to-collect-dna-data-of-50-million-citizens/)
   * インドの州が　[SHIVOM](https://shivom.io/) 社と共同で5000万人分のゲノムデータを集めてBCで管理する
