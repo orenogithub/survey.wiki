@@ -11,6 +11,7 @@
   * 一般財団法人 機械システム振興協会（平成30年3月）
 
 ## [HelthcareITnews](http://www.healthcareitnews.com/directory/blockchain)
+* [Next-gen interoperability: AI, blockchain, FHIR and open source analytics](https://www.healthcareitnews.com/news/next-gen-interoperability-ai-blockchain-fhir-and-open-source-analytics)
 * [Thinking of trying a blockchain project? Here are some must-do first steps](http://www.healthcareitnews.com/news/thinking-trying-blockchain-project-here-are-some-must-do-first-steps) By Mike Miliard, March 19, 2018
   * HIMSS2018 での Hashed Health COO Corey Todaro 氏の講演をまとめたもの。BC 導入を検討する企業に対して4個のアドバイスをしている。
     1. Never lock yourself into a single protocol.
