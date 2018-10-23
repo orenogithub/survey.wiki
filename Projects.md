@@ -5,3 +5,5 @@
 * [DOCKCHAIN](https://pokitdok.com/dokchain/)
 * [SHIVOM](https://shivom.io/)
 * [Medicalchain](https://medicalchain.com/ja/)
+# List of other scientific projects
+* [MaterialsZone](https://www.materials.zone/)
