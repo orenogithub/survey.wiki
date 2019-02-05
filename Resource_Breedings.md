@@ -9,3 +9,6 @@
   * Minimum Information About a Plant Phenotyping Experiment [MIAPPE](http://www.miappe.org/)
   * Breeding API [BrAPI](https://brapi.org/)
 
+# 関連論文
+* [CRISPRを使ったバナナの育種](http://www.natureasia.com/ja-jp/research/highlight/12841)
+
