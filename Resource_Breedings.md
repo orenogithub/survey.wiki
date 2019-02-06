@@ -1,4 +1,5 @@
 # Ressources for breedings
+* [イネ品種・特性データベース](https://ineweb.narcc.affrc.go.jp/)
 * [育種研究のための遺伝資源情報サイト](http://www.affrc.maff.go.jp/docs/pgrfa/gr.htm)
 * [International Treaty on Plant Genetic Resources for Food and Agriculture](http://www.fao.org/plant-treaty/en/)
 * Agronomic Linked Data [AgroLD](http://volvestre.cirad.fr:8080/agrold/)
