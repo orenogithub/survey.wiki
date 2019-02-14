@@ -20,10 +20,15 @@
 ## [Journal articles](https://www.ncbi.nlm.nih.gov/pubmed/?term=blockchain)
 ### Nature/Science
 * [AI researchers embrace Bitcoin technology to share medical data](https://doi.org/10.1038/d41586-018-02641-7) Nature 555, 293-294 (2018)
-  * blockchain を利用した3つのプロジェクトを紹介
+  * BC を利用した3つのプロジェクトを紹介
     * [breastwecan.org](https://www.breastwecan.org/)
     * [Nebula Genomics](https://www.nebulagenomics.io/)
     * [MedRec](https://medrec.media.mit.edu/)
+* [Bitcoin for the biological literature](https://www.nature.com/articles/d41586-019-00447-9)
+  * BC を利用した査読・データ共有システムの紹介
+    * [ScienceMatters](https://www.sciencematters.io/)
+    * [Eureka](https://eurekatoken.io/)
+    * [Artifacts](https://artifacts.ai/)
 
 ### IEEE
 * [Blockchains and Smart Contracts for the Internet of Things](https://ieeexplore.ieee.org/document/7467408/)
